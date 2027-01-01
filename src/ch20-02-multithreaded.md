@@ -97,17 +97,9 @@ fn main() {
 
 <span class="filename">文件名: src/main.rs</span>
 
-```rust,no_run
-# use std::thread;
-# use std::io::prelude::*;
+```rust,ignore,does_not_compile
 # use std::net::TcpListener;
 # use std::net::TcpStream;
-# struct ThreadPool;
-# impl ThreadPool {
-#    fn new(size: u32) -> ThreadPool { ThreadPool }
-#    fn execute<F>(&self, f: F)
-#        where F: FnOnce() + Send + 'static {}
-# }
 #
 fn main() {
     let listener = TcpListener::bind("127.0.0.1:7878").unwrap();
